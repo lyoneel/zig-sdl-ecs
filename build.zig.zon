@@ -1,0 +1,28 @@
+.{
+    .name = .zig__sdl_ecs,
+    .version = "0.1.0",
+    .fingerprint = 0xc46e64e8c3479732, // Changing this has security and trust implications.
+    .minimum_zig_version = "0.17.0",
+    .dependencies = .{
+        .sdl3 = .{
+            .url = "git+https://codeberg.org/7Games/zig-sdl3?ref=v0.2.5#611f56864c7a24a4b0d2c988edd38c0fc96d5be7",
+            .hash = "sdl3-0.2.5-NmT1Qx0CLgDyFAwMZHjjbWaMvkpLSWLaabhioU6Kyb4R",
+        },
+        .mr_ecs = .{
+            .url = "git+https://codeberg.org/Games-by-Mason/mr_ecs#75472fade425a7d51fde180087043b2336c1c2f1",
+            .hash = "mr_ecs-0.1.3-RsdJ_dH8AwAWTct2ScIP1BR6-aQgKrNUSHv1IkqS2Uk7",
+        },
+    },
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+        "src",
+        "scripts",
+        "README.md",
+        "Makefile",
+        "LICENSE",
+        "CHANGELOG.md",
+        "CONTRIBUTING.md",
+        "DEVELOPMENT.md",
+    },
+}

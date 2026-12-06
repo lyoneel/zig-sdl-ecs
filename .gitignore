@@ -1,0 +1,60 @@
+# Zig build outputs
+.zig-cache/
+zig-out/
+zig-pkg/
+
+# Build outputs
+dist/
+build/
+target/
+bin/
+out/
+
+# IDE files
+.idea/
+.vscode/
+*.swp
+*.swo
+*.iml
+*.sublime-*
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Test artifacts
+coverage.*
+coverage/
+.test-results/
+*.test.log
+
+# Temporary files
+*.tmp
+*.bak
+*.log
+temp/
+tmp/
+
+# Dependency caches
+node_modules/
+venv/
+.venv/
+vendor/
+
+# Secrets and credentials
+.env*
+*.pem
+*.key
+
+# Local and runtime artifacts
+local-metadata.md
+RELEASE_SUMMARY.md
+.crush/
+.playwright-mcp/
+*.db
+*.db-wal
+*.db-shm
+
+# JetBrains HTTP client private env
+**/http-client.private.env.json
