@@ -58,3 +58,10 @@ RELEASE_SUMMARY.md
 
 # JetBrains HTTP client private env
 **/http-client.private.env.json
+
+# Planning and internal documents
+INTERNAL_*
+TODO*
+FIXME*
+OLD_*
+plans/
